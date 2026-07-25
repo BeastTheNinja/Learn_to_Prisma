@@ -8,9 +8,9 @@ const MainLayout = () => {
                 <h1 className="text-2xl font-bold">My Blog App</h1>
             </header>
             <main className="p-4">
+                <Navbar />
                 {/* The child routes will be rendered here */}
                 <Outlet />
-                <Navbar />
             </main>
         </div>
     );

@@ -1,10 +1,13 @@
+import { Cards } from "../components/Cards";
+import { CardContainer } from "../components/CardContainer";
 
 
 const HomePage = () => {
     return (
-        <div>
+        <CardContainer>
             {/* ToDo fill homepage up with card components and recieve blogs post */}
-        </div>
+            <Cards />
+        </CardContainer>
     );
 }
 
